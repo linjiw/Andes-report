@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-11-12T20:04:58.759Z",
+  "checkedAt": "2026-12-10T03:18:04.819Z",
   "results": [
     {
       "id": "who-don",
@@ -11,11 +11,11 @@
       "finalUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON600",
       "ok": true,
       "status": 200,
-      "fetchedAt": "2026-11-12T20:04:59.291Z",
+      "fetchedAt": "2026-12-10T03:18:05.094Z",
       "parserKey": "who-don",
       "parserVersion": 1,
-      "contentHash": "97e20701b99f38c3c045ac26345eb4ad75be082649077f530f180379bcd4aef2",
-      "fetchedTextLength": 31687,
+      "contentHash": "ddc8ba345729b360311e2820d48832f8377fcc2162909c3f0fee630142f1dbd5",
+      "fetchedTextLength": 33667,
       "parsed": {
         "totalCases": 8,
         "confirmed": 6,
@@ -61,11 +61,11 @@
       "finalUrl": "https://www.who.int/news/item/07-05-2026-who-s-response-to-hantavirus-cases-linked-to-a-cruise-ship",
       "ok": true,
       "status": 200,
-      "fetchedAt": "2026-11-12T20:04:59.324Z",
+      "fetchedAt": "2026-12-10T03:18:05.747Z",
       "parserKey": "who-response",
       "parserVersion": 1,
-      "contentHash": "128eed0f895159956315569e2948555f97c558a2dbf5d047ccce654564181604",
-      "fetchedTextLength": 5249,
+      "contentHash": "e0f7b143fbb7a87f17ce373635acb695a996d889ece6b055ecaf431396906c35",
+      "fetchedTextLength": 7177,
       "parsed": {
         "totalCases": 8,
         "confirmed": 5,
@@ -98,13 +98,13 @@
       "finalUrl": "https://www.ecdc.europa.eu/en/infectious-disease-topics/hantavirus-infection/surveillance-and-updates/andes-hantavirus-outbreak",
       "ok": true,
       "status": 200,
-      "fetchedAt": "2026-11-12T20:04:59.798Z",
+      "fetchedAt": "2026-12-10T03:18:06.542Z",
       "parserKey": "ecdc-daily",
       "parserVersion": 1,
-      "contentHash": "5e83a2d9dd132f7897d31519695b2ebd1d46b688adda7952ea230fa8047eb67d",
-      "fetchedTextLength": 6287,
+      "contentHash": "62cf06fd266df5d532ced98e66d62854a65f0b769c55e2dfb166631f0123f92b",
+      "fetchedTextLength": 6281,
       "parsed": {
-        "totalCases": 13,
+        "totalCases": null,
         "confirmed": 12,
         "probable": 1,
         "inconclusive": null,
@@ -115,7 +115,7 @@
       },
       "facts": {
         "caseCounts": {
-          "total": 13,
+          "total": null,
           "confirmed": 12,
           "probable": 1,
           "inconclusive": null,
@@ -147,10 +147,10 @@
       "finalUrl": "https://www.cdc.gov/hantavirus/situation-summary/index.html",
       "ok": false,
       "status": 403,
-      "fetchedAt": "2026-11-12T20:04:59.900Z",
+      "fetchedAt": "2026-12-10T03:18:06.651Z",
       "parserKey": "cdc-current",
       "parserVersion": 1,
-      "contentHash": "ea98c5a671d18cef55774094383b0aef1d3a791ead3e12c4e11681aa76b7aec2",
+      "contentHash": "f84a653f36906651572e1292c35340a647cb5a43619729c7ad1af0ac1f31b642",
       "fetchedTextLength": 340,
       "parsed": {
         "riskExtremelyLow": false,
@@ -184,9 +184,9 @@
         "sourceLabel": "ECDC daily update",
         "key": "totalCases",
         "expected": 11,
-        "observed": 13,
-        "type": "baseline-change",
-        "message": "totalCases: baseline 11, page 13"
+        "observed": null,
+        "type": "parser-blank",
+        "message": "totalCases: baseline 11, parser returned blank"
       },
       {
         "sourceId": "ecdc-daily",
@@ -238,7 +238,7 @@
   },
   "status": {
     "fetchErrors": 1,
-    "parserBlanks": 1,
+    "parserBlanks": 2,
     "snapshotReady": false,
     "humanReviewRequired": true
   }
