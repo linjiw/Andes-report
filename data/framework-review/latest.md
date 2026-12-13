@@ -1,6 +1,6 @@
 # Andes framework review
 
-Generated at: 2026-12-12T06:44:35.940Z
+Generated at: 2026-12-13T05:21:35.156Z
 Latest official check: 2026-05-19T07:33:16.517Z
 
 ## Dashboard sync
