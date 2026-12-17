@@ -1,8 +1,21 @@
 window.SOURCE_SNAPSHOT_INDEX = {
   "schemaVersion": 2,
   "updatedAt": "2026-05-19T07:33:16.517Z",
-  "lastCheckedAt": "2026-12-17T13:25:15.741Z",
+  "lastCheckedAt": "2026-12-17T22:14:11.867Z",
   "snapshots": [
+    {
+      "checkedAt": "2026-12-17T22:14:11.867Z",
+      "path": "data/source-snapshots/2026-12-17T22-14-11-867Z.json",
+      "draftPath": "data/update-drafts/2026-12-17T22-14-11-867Z.md",
+      "warnings": 6,
+      "humanReviewRequired": true,
+      "officialRiskStillLow": false,
+      "sourceDisagreement": true,
+      "snapshotReady": false,
+      "statusPublished": false,
+      "fetchErrors": 1,
+      "parserBlanks": 2
+    },
     {
       "checkedAt": "2026-12-17T13:25:15.741Z",
       "path": "data/source-snapshots/2026-12-17T13-25-15-741Z.json",
@@ -631,19 +644,6 @@ window.SOURCE_SNAPSHOT_INDEX = {
       "checkedAt": "2026-11-18T20:40:18.906Z",
       "path": "data/source-snapshots/2026-11-18T20-40-18-906Z.json",
       "draftPath": "data/update-drafts/2026-11-18T20-40-18-906Z.md",
-      "warnings": 6,
-      "humanReviewRequired": true,
-      "officialRiskStillLow": false,
-      "sourceDisagreement": true,
-      "snapshotReady": false,
-      "statusPublished": false,
-      "fetchErrors": 1,
-      "parserBlanks": 1
-    },
-    {
-      "checkedAt": "2026-11-18T07:40:33.814Z",
-      "path": "data/source-snapshots/2026-11-18T07-40-33-814Z.json",
-      "draftPath": "data/update-drafts/2026-11-18T07-40-33-814Z.md",
       "warnings": 6,
       "humanReviewRequired": true,
       "officialRiskStillLow": false,
